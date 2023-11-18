@@ -35,7 +35,7 @@ DON'T:
 - [How to translate (and a file format explanation)](#how-to-translate)
 - [What you should translate (and what you shouldn't)](#what-you-should-translate)
 - [Translation guidelines (only for official translations)](#translation-guidelines)
-- [Submitting translations to the official repository](#submitting-translations-to-the-offical-repository)
+- [Submitting translations to the official repository](#submitting-translations-to-the-official-repository)
   - [Prerequisites](#prerequisites)
   - [How to fork Bismuth](#how-to-fork-bismuth)
   - [Adding your translations](#adding-your-translations)
