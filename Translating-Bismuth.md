@@ -1,5 +1,3 @@
-# Translating Bismuth
-
 Bismuth provides translation files to customise the different forms of text that are used within the mod.
 
 These translation files also store module information, such as AutoGG messages. As such, it isn't recommended
